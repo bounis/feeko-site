@@ -100,7 +100,7 @@ h2 {
 
 p { margin: 0 0 14px; }
 
-ul { margin: 0 0 14px; padding-left: 22px; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
 
 li { margin-bottom: 10px; }
 
